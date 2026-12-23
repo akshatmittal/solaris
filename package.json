@@ -18,11 +18,11 @@
     "version": "changeset version"
   },
   "devDependencies": {
-    "@changesets/cli": "^3.0.3",
+    "@changesets/cli": "^3.2.0",
     "oxfmt": "catalog:",
     "oxlint": "catalog:",
-    "taze": "^21.3.0",
-    "turbo": "^2.11.11",
+    "taze": "^21.4.0",
+    "turbo": "^2.11.17",
     "typescript": "catalog:"
   },
   "devEngines": {
@@ -35,5 +35,5 @@
   "engines": {
     "node": ">=26"
   },
-  "packageManager": "pnpm@12.18.0"
+  "packageManager": "pnpm@12.30.1"
 }
