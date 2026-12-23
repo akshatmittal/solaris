@@ -1,5 +1,11 @@
 # solariskit
 
+## 1.13.1
+
+### Patch Changes
+
+- fcc4e37: Update `@stylexjs/stylex` to 0.19.2. Media-query and pseudo-element selectors in `styles.css` now have lower specificity. The components look the same, but if your CSS overrides these Solaris styles, check that the result is still what you want.
+
 ## 1.13.0
 
 ### Minor Changes
