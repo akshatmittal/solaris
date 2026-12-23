@@ -4,21 +4,21 @@ packages:
   - "tooling/*"
 
 catalog:
-  "@tanstack/react-query": ^5.107.1
-  "@types/node": ^26.6.6
-  "@types/react": ^19.3.0
+  "@tanstack/react-query": ^5.108.9
+  "@types/node": ^26.6.12
+  "@types/react": ^19.3.4
   "@types/react-dom": ^19.3.0
-  autoprefixer: ^10.6.2
-  oxfmt: ^0.78.0
-  oxlint: ^1.93.0
-  postcss: ^8.5.32
-  postcss-prefix-selector: ^2.2.1
+  autoprefixer: ^10.7.1
+  oxfmt: ^0.84.0
+  oxlint: ^1.99.0
+  postcss: ^8.5.35
+  postcss-prefix-selector: ^2.3.0
   react: ^19.3.1
   react-dom: ^19.3.1
-  tsdown: ^0.23.7
+  tsdown: ^0.23.11
   typescript: ^6.0.3
-  viem: ^2.57.18
-  wagmi: ^3.7.11
+  viem: ^2.58.15
+  wagmi: ^3.7.12
 
 overrides:
   "@types/react": "catalog:"
@@ -38,7 +38,8 @@ overrides:
   "@solana/connector>@solana/keychain-vault": "-"
   "@solana/connector>@solana/web3.js": "-"
   "@solana/connector>@walletconnect/universal-provider": "-"
-  "@reown/appkit>@walletconnect/universal-provider": "2.26.0"
+  "@reown/appkit>@walletconnect/universal-provider": "2.26.2"
+  "@walletconnect/ethereum-provider>@reown/appkit": "1.8.24"
 
 packageExtensions:
   "@solana/connector@*":
